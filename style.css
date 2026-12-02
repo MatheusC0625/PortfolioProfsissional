@@ -471,10 +471,6 @@ body {
   animation: tech-scroll 42s linear infinite;
 }
 
-.tech-marquee-wrap:hover .tech-marquee-track {
-  animation-play-state: paused;
-}
-
 .tech-pill {
   flex-shrink: 0;
   padding: 0.65rem 1.4rem;
